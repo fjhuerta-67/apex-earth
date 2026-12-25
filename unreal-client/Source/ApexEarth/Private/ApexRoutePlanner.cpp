@@ -5,6 +5,7 @@
 #include "HAL/FileManager.h"
 #include "Interfaces/IHttpResponse.h"
 #include "Misc/FileHelper.h"
+#include "Misc/Guid.h"
 #include "Misc/Paths.h"
 #include "Serialization/JsonSerializer.h"
 #include "Widgets/Input/SButton.h"

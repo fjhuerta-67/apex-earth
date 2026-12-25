@@ -11,6 +11,7 @@
 #include "Materials/MaterialInterface.h"
 #include "Misc/PackageName.h"
 #include "Misc/Paths.h"
+#include "PixelFormat.h"
 #include "Serialization/Archive.h"
 #include "ProceduralMeshComponent.h"
 #include "TextureResource.h"
@@ -18,6 +19,7 @@
 
 #include <algorithm>
 #include <cmath>
+#include <vector>
 
 // Geometry is authored in centimetres from the road at the axle midpoint.
 // Only Build converts that frame to the simulator's centre of gravity.
