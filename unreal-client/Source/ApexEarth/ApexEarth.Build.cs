@@ -6,6 +6,7 @@ public class ApexEarth : ModuleRules
     {
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
         CppStandard = CppStandardVersion.Cpp20;
+        bEnableExceptions = true; // Match CesiumRuntime; keeps nonstd/expected.hpp off its raw <windows.h> SEH fallback in Shipping.
         bUseUnity = false; // Avoid merging renderer and HUD translation-unit color names.
 
         PublicDependencyModuleNames.AddRange(new string[]
