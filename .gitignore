@@ -1,0 +1,26 @@
+# Python / track-compiler
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+track-compiler/cache/
+track-compiler/uv.lock
+.pytest_cache/
+
+# Unreal Engine 5.5
+unreal-client/Plugins/CesiumForUnreal/
+unreal-client/Binaries/
+unreal-client/Builds/
+unreal-client/build/
+unreal-client/DerivedDataCache/
+unreal-client/Intermediate/
+unreal-client/Saved/
+unreal-client/Content/Tracks/
+unreal-client/.vs/
+unreal-client/*.sln
+
+# OS / local secrets
+.DS_Store
+Thumbs.db
+.env
+.env.*

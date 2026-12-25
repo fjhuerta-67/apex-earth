@@ -1,0 +1,11 @@
+{
+  "profile": "full",
+  "sha256": {
+    "T_Asphalt_Color.jpg": "5f770fc8e3f9d8bba70f4981b37e81fc5448f7ac6c0e8254dac34fb232e42f90",
+    "T_Asphalt_NormalDX.jpg": "9e3a918bd236c754ce1001c2f04e41083cf3e882a43d916600a701dd0e8bc43e",
+    "T_Asphalt_Roughness.jpg": "75364db36f966715d800dbda4ad78a1d8aae114ea7d2350a380a30520bb7722e",
+    "T_Concrete_Color.jpg": "d1b2d246cb935b0a87c391587a41c7158478f32196ce56b3a92a1cbb377f9868",
+    "T_Concrete_NormalDX.jpg": "71b9f64ef9d65a6e836dfac2104a71d4fdc2d97576a8083309e5c240141cdcdd",
+    "T_Concrete_Roughness.jpg": "e9362059a7427467135b989f0beb1938213730947e68764b5bd55b9b50d8420a"
+  }
+}

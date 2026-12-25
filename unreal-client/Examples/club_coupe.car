@@ -1,0 +1,19 @@
+; Copy into Saved/CarPacks to enable. Original demonstration tune, not factory data.
+version=1
+id=club_coupe
+base=bmw_2002_turbo
+name=Club Coupe 2.1
+drive=RWD
+aspiration=TURBO
+cylinders=4
+enginePosition=front
+dryMassKg=1090
+idleRpm=950
+redlineRpm=6750
+revLimiterRpm=7000
+torqueNm=800:110,2100:156,3500:236,4800:250,6100:215,7000:150
+gears=3.5,2.02,1.38,1.0,0.83
+finalDrive=3.64
+frontSpringNPerM=47000
+rearSpringNPerM=52000
+colors=#042F4A,#E03524,#FFC743,#DEE8EC

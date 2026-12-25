@@ -1,0 +1,195 @@
+{
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "assets": {
+    "Grass": {
+      "ambientcg_id": "Grass004",
+      "url": "https://ambientcg.com/a/Grass004",
+      "files": {
+        "T_Grass_Color.jpg": {
+          "sha256": "f015d72f2e3684db6e38bd7b67667edf1dbc4df6852ae1448f4e05a69fbd78c4",
+          "bytes": 129518,
+          "size": 512
+        },
+        "T_Grass_NormalDX.jpg": {
+          "sha256": "9079b00c5cfab52423ebb689a56cc12501737dd2a54d0a6ee2c8520b7755e5a5",
+          "bytes": 267011,
+          "size": 512
+        },
+        "T_Grass_Roughness.jpg": {
+          "sha256": "87a7cbec8752c6ea2e4b2adf01be6e254db5e3b47c514d61f7df03aea5333733",
+          "bytes": 96628,
+          "size": 512
+        }
+      }
+    },
+    "Forest": {
+      "ambientcg_id": "Ground068",
+      "url": "https://ambientcg.com/a/Ground068",
+      "files": {
+        "T_Forest_Color.jpg": {
+          "sha256": "fb718306a89ef9a2d7b5c475c642b1ae04ddf139c01fe9e37609fe82aee01609",
+          "bytes": 110068,
+          "size": 512
+        },
+        "T_Forest_NormalDX.jpg": {
+          "sha256": "3883531c985ce93e350e99c686c8d8a106744864ffe9b0afc714bf506438264c",
+          "bytes": 236424,
+          "size": 512
+        },
+        "T_Forest_Roughness.jpg": {
+          "sha256": "117fcd97af0582fb1ce266089ddfdb076d9b1023b1c844f6f2d780086db06118",
+          "bytes": 74757,
+          "size": 512
+        }
+      }
+    },
+    "Rock": {
+      "ambientcg_id": "Rock051",
+      "url": "https://ambientcg.com/a/Rock051",
+      "files": {
+        "T_Rock_Color.jpg": {
+          "sha256": "19e26edf20d542c1713fa046dd4032c4ffae31f182c02aca13b3777dd697911a",
+          "bytes": 107044,
+          "size": 512
+        },
+        "T_Rock_NormalDX.jpg": {
+          "sha256": "63bd0de1bbc311e4990221d17e4767793b962b55e7de0eadd18c22ecfd4ad931",
+          "bytes": 215375,
+          "size": 512
+        },
+        "T_Rock_Roughness.jpg": {
+          "sha256": "f77b67b76e9a51fa503dddf7190c72a9de07ee13a021b66d35d09e4a6911bd0f",
+          "bytes": 52387,
+          "size": 512
+        }
+      }
+    },
+    "Gravel": {
+      "ambientcg_id": "Gravel021",
+      "url": "https://ambientcg.com/a/Gravel021",
+      "files": {
+        "T_Gravel_Color.jpg": {
+          "sha256": "15955c6592696a6fd61907025b592b9523d8dbc9eddbb272d4f4793bbda2ce1a",
+          "bytes": 84239,
+          "size": 512
+        },
+        "T_Gravel_NormalDX.jpg": {
+          "sha256": "d820c7543ebf034b2530c3d9578039274d875106ac12d49ae15817803dc74d5e",
+          "bytes": 296493,
+          "size": 512
+        },
+        "T_Gravel_Roughness.jpg": {
+          "sha256": "f722d6cdde3675773fd8b74d70eab89051b02e1a2ac61647d66b09666d0a8134",
+          "bytes": 70420,
+          "size": 512
+        }
+      }
+    },
+    "Plaster": {
+      "ambientcg_id": "Plaster003",
+      "url": "https://ambientcg.com/a/Plaster003",
+      "files": {
+        "T_Plaster_Color.jpg": {
+          "sha256": "36073c708e837125866eeec308fe586e486d4145259658731a92dfb1c3e73728",
+          "bytes": 99107,
+          "size": 512
+        },
+        "T_Plaster_NormalDX.jpg": {
+          "sha256": "05d16ce517e3df8996f8a48428b05918c384d66cc0b21008c527a2bdbd831e2e",
+          "bytes": 169496,
+          "size": 512
+        },
+        "T_Plaster_Roughness.jpg": {
+          "sha256": "89c3799b897019b065a24689c709f8ed07af6dd6a664f1c78b69e565474f41ea",
+          "bytes": 17541,
+          "size": 512
+        }
+      }
+    },
+    "Stone": {
+      "ambientcg_id": "Bricks076A",
+      "url": "https://ambientcg.com/a/Bricks076A",
+      "files": {
+        "T_Stone_Color.jpg": {
+          "sha256": "8a5cb78e058c3d42e2b816dee2ac2827c7cb0eb297da18d268af69f4ef95f26d",
+          "bytes": 96478,
+          "size": 512
+        },
+        "T_Stone_NormalDX.jpg": {
+          "sha256": "b06451e3cfe808d7ea9bc5a18afc1003afef465474eb7d6b50eb316bc99fc4c0",
+          "bytes": 219369,
+          "size": 512
+        },
+        "T_Stone_Roughness.jpg": {
+          "sha256": "fafbc2c5ea27a0b88e34f4efc26962f9a56b1e0b831013454ec5573631ea42c0",
+          "bytes": 56767,
+          "size": 512
+        }
+      }
+    },
+    "Brick": {
+      "ambientcg_id": "Bricks097",
+      "url": "https://ambientcg.com/a/Bricks097",
+      "files": {
+        "T_Brick_Color.jpg": {
+          "sha256": "bb8e5981f6fbadc6e11233133d2a9312821acd97ca9b2410cd2f83bf05483cfc",
+          "bytes": 103644,
+          "size": 512
+        },
+        "T_Brick_NormalDX.jpg": {
+          "sha256": "5184a3a33e0d03ddb12d43cf977a6766eadb969e846760e573d24cb4aa866d56",
+          "bytes": 156337,
+          "size": 512
+        },
+        "T_Brick_Roughness.jpg": {
+          "sha256": "d13cee87f49be53e0505df3dba71fbebaaa002c31221a08609fb368dd751a7cf",
+          "bytes": 79159,
+          "size": 512
+        }
+      }
+    },
+    "Roof": {
+      "ambientcg_id": "RoofingTiles012A",
+      "url": "https://ambientcg.com/a/RoofingTiles012A",
+      "files": {
+        "T_Roof_Color.jpg": {
+          "sha256": "9e4af6850308f5a8df9e81010478366b3d19679a9ada507987767a49af47c080",
+          "bytes": 28759,
+          "size": 512
+        },
+        "T_Roof_NormalDX.jpg": {
+          "sha256": "df8fde90833527dfdeb1ffc210a06888750462df00ca6fcd4ae127198e02a5a3",
+          "bytes": 105597,
+          "size": 512
+        },
+        "T_Roof_Roughness.jpg": {
+          "sha256": "0a562860d6f1d4e00703de0733dd421a77187c8a5dad08933af2664f3d620cb6",
+          "bytes": 46732,
+          "size": 512
+        }
+      }
+    },
+    "Bark": {
+      "ambientcg_id": "Bark014",
+      "url": "https://ambientcg.com/a/Bark014",
+      "files": {
+        "T_Bark_Color.jpg": {
+          "sha256": "6154a5fd972b414bc082d595a048dd5f327af256cd7ae2e9e67bb507d6b6fe58",
+          "bytes": 26940,
+          "size": 256
+        },
+        "T_Bark_NormalDX.jpg": {
+          "sha256": "08345f6c730474946b7b4ca8710c1f995fbeb7f89795cdca46b4896a7cdd17d4",
+          "bytes": 30457,
+          "size": 256
+        },
+        "T_Bark_Roughness.jpg": {
+          "sha256": "58e079c5c859e074ae14a22dac071db12b96b3a9e5ffb2df91f69f56a5cbcfa2",
+          "bytes": 21934,
+          "size": 256
+        }
+      }
+    }
+  }
+}
