@@ -25,6 +25,7 @@ class UApexTunnelPreset final : public USoundEffectSubmixPreset {
     GENERATED_BODY()
 public:
     TSharedPtr<ApexSoundRuntime::FReturnControl, ESPMode::ThreadSafe> Control;
+    virtual void Init() override {}    // Override PURE_VIRTUAL base without calling Super::Init().
     virtual void OnInit() override {}  // No mutable preset settings; Control is assigned before registration.
     virtual FSoundEffectBase* CreateNewEffect() const override;
     virtual USoundEffectPreset* CreateNewPreset(UObject* Outer, FName Name, EObjectFlags Flags) const override;
